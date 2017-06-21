@@ -14,4 +14,4 @@ GPS-определитель координат с точностью менее
 
 В меню команда "Настройки" открывает экран управления настройками местоположения.
 
-![Экран системных настроек определения местоположения](https://web.telegram.org/cca8f92f-883a-4efe-857d-bedf10450ad3)
+![Экран системных настроек определения местоположения](https://psv4.userapi.com/c816234/u169898508/docs/60ebd7e4b47e/343f89d2-8a80-45b2-89b4-91fbf55434e6.jpg?extra=Y7AS4AlwqXiXzX9tTCM_ovnX1a4-ACNaevvD_64cT2_kErrRAhAWMJ1wJvE_I8xvGXAY_0FBWsqTsJ6rd03esC8ht2_VNFqHlTnsfSNOF_4L9KMqqfk1LYMUU-k)
